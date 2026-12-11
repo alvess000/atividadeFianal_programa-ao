@@ -24,4 +24,6 @@ FOREIGN KEY (id_membro) REFERENCES membro(id_membro)
 
 
 
- 
+ INSERT INTO membro (nome, email, cargo) VALUES
+('Ana Silva', 'ana@email.com', 'Desenvolvedora'),
+('Bruno Costa', 'bruno@email.com', 'Designer'),
