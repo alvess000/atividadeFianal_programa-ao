@@ -50,7 +50,8 @@ tarefa.prazo,
 tarefa.status 
 FROM tarefa = 
 JOIN membro ON tarefa.id_membro = membro.id_membro
-WHERE tarefa.status = 'A Fazer';
+WHERE tarefa.prazo < '2026-12-11' AND tarefa.status <> 'Concluído';
+
 
 
 
