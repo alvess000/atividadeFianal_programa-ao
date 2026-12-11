@@ -30,3 +30,7 @@ FOREIGN KEY (id_membro) REFERENCES membro(id_membro)
 ('Carla Mendes', 'carla@email.com', 'Analista'),
 ('Diego Rocha', 'diego@email.com', 'Testador'),
 ('Elena Souza', 'elena@email.com', 'Líder');
+
+INSERT INTO tarefa (titulo, prazo, status, id_membro) VALUES
+('Criar banco de dados', '2026-12-01', 'Concluído', 1),
+('Desenhar telas', '2026-12-05', 'Em Andamento', 2), 
