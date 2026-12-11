@@ -43,4 +43,11 @@ SET status = 'Concluído'
 WHERE id_tarefa = 2;
 
 
+SELECT
+membro.nome,
+tarefa.titulo,
+tarefa.prazo,
+tarefa.status 
+
+
 
