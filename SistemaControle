@@ -3,9 +3,13 @@ DROP TABLE IF EXISTS membro;
 
 
 
+CREATE TABLE membro (
+    id_membro BIGINT GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
+    nome VARCHAR(100) NOT NULL,
+    email VARCHAR(100) NOT NULL UNIQUE,
+    cargo VARCHAR(50) NOT NULL
 
-
-
+);
 
 
 
