@@ -12,7 +12,14 @@ CREATE TABLE membro (
 
 
 
-
+CREATE TABLE tarefa (
+    id_tarefa BIGINT GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
+    titulo VARCHAR(100) NOT NULL,
+    prazo DATE NOT NULL,
+    status VARCHAR(20) NOT NULL,
+    id_membro BIGINT NOT NULL,
+    FOREIGN KEY (id_membro) REFERENCES membro(id_membro)
+);
 
 
 
