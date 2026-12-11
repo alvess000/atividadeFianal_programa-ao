@@ -61,6 +61,15 @@ FROM tarefa
 JOIN membro ON tarefa.id_membro = membro.id_membro
 WHERE tarefa.status = 'A Fazer';
 
+-- Consulta 3: Listar todas as tarefas de um membro específico (ex: Ana Silva)
+SELECT
+   membro.nome,
+   tarefa.titulo,
+   tarefa.status,
+   *tarefa.prazo
+FROM tarefa
+JOIN membro ON tarefa.id_membro = membro.id_membro
+WHERE tarefa.id_membro = 1;
 
 
 
