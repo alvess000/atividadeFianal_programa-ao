@@ -34,3 +34,6 @@ FOREIGN KEY (id_membro) REFERENCES membro(id_membro)
 INSERT INTO tarefa (titulo, prazo, status, id_membro) VALUES
 ('Criar banco de dados', '2026-12-01', 'Concluído', 1),
 ('Desenhar telas', '2026-12-05', 'Em Andamento', 2), 
+('Programar login', '2026-12-08', 'A Fazer', 1),
+('Testar sistema', '2026-12-15', 'A Fazer', 4),
+('Revisar projeto', '2026-12-20', 'A Fazer', 5);
