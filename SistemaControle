@@ -1,1 +1,5 @@
-
+table membro { 
+id_membro int [ pk,incremente]
+nome varchar(100) [not null ]
+email varchar (100) [not null unique]
+  } 
